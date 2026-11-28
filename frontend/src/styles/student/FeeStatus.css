@@ -1,0 +1,112 @@
+.layout {
+  display: flex;
+}
+
+/* MAIN PAGE */
+.fee-page {
+  flex: 1;
+  padding: 30px;
+  background: #fff7fa;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fee-title {
+  font-size: 26px;
+  color: #b56b7b;
+  margin-bottom: 20px;
+  animation: fadeDown 0.5s ease;
+}
+
+/* CARD */
+.fee-card {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  animation: fadeUp 0.5s ease;
+}
+
+/* ROW */
+.fee-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.fee-row span {
+  color: #777;
+}
+
+/* STATUS */
+.status-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 600;
+  display: inline-block;
+  min-width: 90px;
+  text-align: center;
+}
+
+.status-pill.paid {
+  background: #2ecc71;
+}
+
+.status-pill.unpaid {
+  background: #ff6b6b;
+}
+
+.status-pill.pending {
+  background: #f39c12;
+}
+
+.status-pill.overdue {
+  background: #e74c3c;
+}
+
+.bank-account {
+  color: #333;
+  font-size: 0.98rem;
+}
+
+.payment-instructions {
+  display: block;
+  text-align: right;
+  max-width: 320px;
+  color: #555;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+/* BUTTON */
+.upload-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #a05b72;
+  color: white;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  background: #dcc3cb;
+}
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

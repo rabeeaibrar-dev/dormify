@@ -1,0 +1,214 @@
+.notifications-main {
+  margin-left: 240px;
+  padding: 30px;
+}
+
+/* Heading + Subheading */
+.notifications-main h1,
+.notifications-main h2,
+.notifications-main h3 {
+  color: #bf8191;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #bf8191;
+  opacity: 0.8;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Mark All as Read Button */
+.mark-read-btn {
+  background: #bf8191;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(191, 129, 145, 0.25);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.mark-read-btn:hover {
+  background: #a86b7d;
+  box-shadow: 0 6px 18px rgba(191, 129, 145, 0.35);
+  transform: translateY(-2px);
+}
+
+.mark-read-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(191, 129, 145, 0.25);
+}
+
+/* Form Card */
+.form-card {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-card input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #bf8191;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.form-card input:focus {
+  border-color: #bf8191;
+  box-shadow: 0 0 0 2px rgba(191, 129, 145, 0.15);
+}
+
+/* Theme Button */
+.form-card button {
+  background: #bf8191;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.form-card button:hover {
+  background: #a86b7d;
+}
+
+
+.form-card button {
+  background: #bf8191 !important;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  outline: none;
+  box-shadow: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form-card button:hover {
+  background: #bf8191 !important;
+}
+
+.form-card button:active,
+.form-card button:focus {
+  background: #bf8191 !important;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Notifications List */
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Notification Card */
+.notification-card {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eef2f7;
+  position: relative;
+}
+
+/* Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Status */
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* Sent */
+.sent {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Pending */
+.pending {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* RESPONSIVENESS */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .notifications-main {
+    margin-left: 0;
+    width: 100%;
+    padding: 15px;
+  }
+
+  .form-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form-card input {
+    width: 100%;
+  }
+
+  .form-card button {
+    width: 100%;
+  }
+
+  .notification-card {
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

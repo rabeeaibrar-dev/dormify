@@ -1,0 +1,90 @@
+.geo-page {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.geo-main {
+  flex: 1;
+  margin-left: 230px;
+  padding: 30px;
+}
+
+.geo-main h2 {
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.geo-main > p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.geo-form-card,
+.geo-list-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.geo-form-card h3,
+.geo-list-card h3 {
+  margin-top: 0;
+  color: #9b4d72;
+}
+
+.geo-form-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.geo-btn-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.geo-btn {
+  padding: 10px 16px;
+  background: #9b4d72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.geo-btn.secondary {
+  background: #888;
+}
+
+.geo-btn.small {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.geo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.geo-item p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .geo-main {
+    margin-left: 0;
+    padding: 15px;
+  }
+}

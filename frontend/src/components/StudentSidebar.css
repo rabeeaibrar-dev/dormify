@@ -1,0 +1,429 @@
+/* ── main content offset (sibling of sidebar) ── */
+.student-sidebar.open ~ .student-main-content,
+.student-sidebar.open ~ .attendance-main,
+.student-sidebar.open ~ .main,
+.student-sidebar.open ~ .notif-main,
+.student-sidebar.open ~ .fee-page,
+.student-sidebar.open ~ .complaints-page,
+.student-sidebar.open ~ .room-container,
+.student-sidebar.open ~ .mess-container,
+.student-sidebar.open ~ .profile-layout,
+.student-sidebar.open ~ .dashboard {
+  margin-left: 240px;
+  transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.student-sidebar:not(.open) ~ .student-main-content,
+.student-sidebar:not(.open) ~ .attendance-main,
+.student-sidebar:not(.open) ~ .main,
+.student-sidebar:not(.open) ~ .notif-main,
+.student-sidebar:not(.open) ~ .fee-page,
+.student-sidebar:not(.open) ~ .complaints-page,
+.student-sidebar:not(.open) ~ .room-container,
+.student-sidebar:not(.open) ~ .mess-container,
+.student-sidebar:not(.open) ~ .profile-layout,
+.student-sidebar:not(.open) ~ .dashboard {
+  margin-left: 70px;
+  transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.student-main-content {
+  margin-top: 60px;
+  padding: 20px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+}
+
+.student-sidebar:not(.open) ~ .attendance-main {
+  width: calc(100% - 70px);
+}
+
+/* Sidebar */
+.student-sidebar {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 70px;
+  height: calc(100vh - 60px);
+  background: linear-gradient(180deg, #bf8191, #e7a9bb);
+  transition: width 0.3s ease;
+  color: white;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.student-top,
+.student-user-info,
+.student-logout {
+  flex-shrink: 0;
+}
+
+.student-sidebar.open {
+  width: 240px;
+}
+
+/* Top */
+.student-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  min-height: 52px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.student-sidebar:not(.open) .student-top {
+  justify-content: center;
+  padding: 12px 8px;
+}
+
+.student-logo {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.student-toggle {
+  font-size: 18px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.student-sidebar-backdrop {
+  position: fixed;
+  inset: 60px 0 0 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1999;
+}
+
+.student-mobile-menu-btn {
+  position: fixed;
+  top: 72px;
+  left: 14px;
+  z-index: 1998;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: #bf8191;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+/* User Info */
+.student-user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  margin: 8px 12px 6px;
+}
+
+.student-user-icon {
+  color: white;
+  font-size: 16px;
+}
+
+.student-user-name {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.student-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.student-user-role {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 11px;
+  display: block;
+}
+
+/* Menu */
+.menu-section-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 8px 12px 2px;
+  letter-spacing: 1px;
+}
+
+.student-menu {
+  margin-top: 4px;
+  flex: 1 1 0%;
+  height: 0;
+  min-height: 0;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.55) rgba(255, 255, 255, 0.12);
+  padding: 4px 6px 10px 10px;
+}
+
+.student-menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.student-menu::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  margin: 4px 0;
+}
+
+.student-menu::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 6px;
+  min-height: 40px;
+}
+
+.student-menu::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.student-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 2px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  transition: 0.2s;
+  box-sizing: border-box;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.student-sidebar:not(.open) .student-item {
+  justify-content: center;
+  padding: 10px;
+  gap: 0;
+}
+
+.student-item:hover,
+.student-item.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.student-item svg {
+  font-size: 18px;
+  flex-shrink: 0;
+  width: 20px;
+}
+
+/* Logout */
+.student-logout {
+  margin: 8px 12px 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #b37a8d;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.student-sidebar:not(.open) .student-logout {
+  justify-content: center;
+  gap: 0;
+  padding: 10px;
+  margin: 8px 8px 16px;
+}
+
+.student-logout:hover {
+  background: #dcc3cb;
+}
+
+/* First login password change popup */
+.change-password-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.change-password-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.change-password-box h2 {
+  color: #9b4d72;
+  margin-bottom: 8px;
+}
+
+.change-password-box p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.change-password-hint {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 16px !important;
+}
+
+.change-password-box label {
+  display: block;
+  font-size: 13px;
+  color: #333;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.change-password-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.cp-input-wrap {
+  position: relative;
+}
+
+.cp-input-wrap input {
+  padding-right: 40px;
+}
+
+.cp-eye-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #888;
+  font-size: 16px;
+}
+
+.cp-submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #9b4d72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.cp-submit-btn:hover {
+  background: #7a3d5a;
+}
+
+.cp-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 1024px) {
+  .student-sidebar.open ~ .student-main-content,
+  .student-sidebar.open ~ .attendance-main,
+  .student-sidebar.open ~ .main,
+  .student-sidebar.open ~ .notif-main,
+  .student-sidebar.open ~ .fee-page,
+  .student-sidebar.open ~ .complaints-page,
+  .student-sidebar.open ~ .room-container,
+  .student-sidebar.open ~ .mess-container,
+  .student-sidebar.open ~ .profile-layout,
+  .student-sidebar.open ~ .dashboard {
+    margin-left: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .student-sidebar.mobile {
+    left: -280px;
+    width: min(280px, 88vw);
+    z-index: 2000;
+    transition: left 0.3s ease;
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+  }
+
+  .student-sidebar.mobile.open {
+    left: 0;
+    width: min(280px, 88vw);
+  }
+
+  .student-sidebar.mobile:not(.open) {
+    pointer-events: none;
+  }
+
+  .student-main-content,
+  .main,
+  .notif-main,
+  .attendance-main,
+  .fee-page,
+  .complaints-page,
+  .room-container,
+  .mess-container,
+  .profile-layout,
+  .dashboard {
+    margin-left: 0 !important;
+    padding-top: 70px !important;
+    width: 100% !important;
+    max-width: 100vw;
+    box-sizing: border-box;
+  }
+}

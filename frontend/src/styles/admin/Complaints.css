@@ -1,0 +1,211 @@
+.complaints-main {
+  margin-left: 240px;
+  padding: 30px;
+}
+
+/* Headings */
+.complaints-main h1,
+.complaints-main h2,
+.complaints-main h3 {
+  color: #bf8191;
+}
+
+.subtitle {
+  color: #bf8191;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  border: 1px solid #eef2f7;
+  margin: 30px auto;
+  max-width: 1200px;
+}
+
+/* Form Grid */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.form-grid input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.form-grid input:focus {
+  border-color: #bf8191;
+  box-shadow: 0 0 0 2px rgba(191, 129, 145, 0.15);
+}
+
+/* PRIMARY BUTTON FIXED (no blue issue anymore) */
+.primary-btn {
+  background: #bf8191 !important;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  appearance: none;
+  outline: none;
+}
+
+.primary-btn:hover {
+  background: #a86b7d !important;
+}
+
+/* Table Card */
+.table-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  border: 1px solid #eef2f7;
+  overflow-x: auto;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+thead {
+  background: #bf8191;
+  color: white;
+  font-weight: 600;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* FIX FADE ISSUE */
+tbody tr {
+  background: #ffffff;
+}
+
+tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tr:hover {
+  background: #f1f5f9;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.status-badge.pending {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge.in-progress {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status-badge.resolved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Action Buttons */
+.actions button {
+  margin-right: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-assign {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-inprogress {
+  background: #fbbf24;
+  color: white;
+}
+
+.btn-resolve {
+  background: #16a34a;
+  color: white;
+}
+
+/* Empty State */
+.empty {
+  text-align: center;
+  padding: 22px;
+  color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .complaints-main {
+    margin-left: 80px;
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .complaints-main {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    min-width: 100%;
+  }
+
+  .actions button {
+    margin-bottom: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .complaints-main h1 {
+    font-size: 18px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 10px;
+    font-size: 12px;
+  }
+}

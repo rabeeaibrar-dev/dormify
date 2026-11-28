@@ -1,0 +1,281 @@
+/* --- Navbar --- */
+.navbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  background-color: #f5d5d5;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 10001;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+/* Logo left me rahega */
+.logo {
+  width: auto;
+  max-height: 65px;
+  display: block;
+}
+
+/* Nav links ko center me laane ke liye */
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-center a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Right side buttons same style me */
+.nav-right {
+    margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.btn-login, .btn-signup {
+   border: 1px solid #bf8191;
+  margin-left: 10px;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-login {
+  border: 1px solid #bf8191;
+  background: #d98f9e;
+  border: 1px solid #d98f9e;
+  color: #fff;
+}
+
+.btn-signup {
+  border: 1px solid #bf8191;
+  background: #d98f9e;
+  color: #fff;
+}
+
+/* Navbar Links */
+.nav-link {
+  color: #f5f5f5;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #b76e79;
+}
+
+/* Active Link (current page) */
+.nav-link.active {
+  color: #b76e79;
+  font-weight: 600;
+}
+
+/* Right side buttons */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Unique Gradient Buttons */
+.btn-login,
+.btn-signup {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Gradient + Glow styles */
+.btn-login {
+  background: linear-gradient(60deg, #b76e79, #e7a1b0);
+  box-shadow: 0 0 8px rgba(183, 110, 121, 0.4);
+}
+
+.btn-signup {
+  background: linear-gradient(90deg, #e7a1b0, #b76e79);
+  box-shadow: 0 0 8px rgba(183, 110, 121, 0.4);
+}
+
+/* Hover effects */
+.btn-login:hover,
+.btn-signup:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px rgba(183, 110, 121, 0.7);
+}
+
+
+
+/* ===================== */
+/* HAMBURGER (DESKTOP) */
+/* ===================== */
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #9b4d72;
+}
+
+/* Overlay + close — hidden by default */
+.menu-overlay {
+  display: none;
+}
+
+.close-btn {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0;
+  line-height: 1;
+}
+
+
+/* ===================== */
+/* MOBILE NAVBAR FIXED */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 10px 15px;
+    height: 60px;
+    overflow: visible;
+  }
+
+  /* LOGO */
+  .logo {
+    width: 75px;
+  }
+
+  /* HAMBURGER */
+  .hamburger {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    color: #9b4d72;
+    z-index: 10002;
+  }
+
+  /* Mobile slide-out menu — matches admin/student sidebar theme */
+  .nav-center {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    transform: none;
+    width: 270px;
+    height: 100vh;
+    background: linear-gradient(180deg, #bf8191 0%, #d49aad 50%, #e7a9bb 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 70px 0 20px;
+    z-index: 10000;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+    box-shadow: 4px 0 20px rgba(155, 77, 114, 0.35);
+  }
+
+  /* OPEN STATE */
+  .nav-center.active {
+    left: 0;
+  }
+
+  .menu-overlay.active {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(80, 40, 55, 0.45);
+    z-index: 9999;
+  }
+
+  .nav-center .nav-link {
+    width: 100%;
+    padding: 16px 24px;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+    box-sizing: border-box;
+  }
+
+  .nav-center .nav-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+  }
+
+  .nav-center .nav-link.active {
+    background: rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    font-weight: 600;
+    border-left: 4px solid #ffffff;
+    padding-left: 20px;
+  }
+
+  /* RIGHT BUTTONS */
+  .nav-right {
+    gap: 6px;
+  }
+
+  .btn-login,
+  .btn-signup {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  /* Close button — mobile only, when menu is open */
+  .nav-center.active .close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 36px;
+    height: 36px;
+    font-size: 26px;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .nav-center.active .close-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+  }
+}

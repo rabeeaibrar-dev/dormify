@@ -1,0 +1,150 @@
+/* MAIN LAYOUT WRAPPER */
+.student-layout {
+  display: flex;
+}
+
+/* PAGE AREA (IMPORTANT FIX) */
+.complaints-page {
+  flex: 1;
+  margin-left: 70px; /* sidebar width */
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #fff7fa;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Form Card */
+.complaint-form-card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.complaint-form-card h2 {
+  margin-bottom: 15px;
+  color: #b76e79;
+}
+
+.complaint-form-card input,
+.complaint-form-card select,
+.complaint-form-card textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #e6d6db;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.complaint-form-card textarea {
+  height: 120px;
+  resize: none;
+}
+
+.complaint-form-card button {
+  width: 100%;
+  padding: 10px;
+  background: #c98a97;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complaint-form-card button:hover {
+  background: #b76e79;
+}
+
+/* List Card */
+.complaint-list-card {
+  flex: 1.2;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.complaint-list-card h2 {
+  margin-bottom: 15px;
+  color: #b76e79;
+}
+
+.empty {
+  color: gray;
+}
+
+/* Complaint Item */
+.complaint-item {
+  border: 1px solid #f0e1e6;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background: #fffafc;
+}
+
+.complaint-item .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+
+/* FIX: default status style */
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.category {
+  font-size: 13px;
+  color: #888;
+}
+
+.message {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+
+/* ===================== */
+/* ✅ RESPONSIVE FIX */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+  .student-layout {
+    flex-direction: column;
+  }
+
+  .complaints-page {
+    flex-direction: column;
+    margin-left: 0;
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .complaint-form-card,
+  .complaint-list-card {
+    width: 100%;
+    flex: none;
+  }
+
+  .complaint-item {
+    font-size: 13px;
+  }
+
+  .complaint-form-card textarea {
+    height: 100px;
+  }
+}

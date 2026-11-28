@@ -1,0 +1,120 @@
+.att-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #fff7fa;
+}
+
+/* main */
+.att-main {
+  flex: 1;
+  margin-left: 240px;
+  padding: 25px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* headings */
+.title {
+  margin: 0;
+  color: #b56b7b;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  color: #bf8191;
+  margin: 28px 0 12px;
+  font-size: 18px;
+}
+
+.today-card .present {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.today-card .late {
+  color: #e67e22;
+  font-weight: 600;
+}
+
+.today-card .pending {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.today-card .absent {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.daily-header {
+  grid-template-columns: 1.2fr 0.8fr 1fr 1fr;
+}
+
+/* today card */
+.today-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* table */
+.att-table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.att-header {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #f1f3f5;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.att-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* status colors */
+.status.present {
+  color: green;
+  font-weight: bold;
+}
+
+.status.late {
+  color: orange;
+  font-weight: bold;
+}
+
+.status.pending {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.status.absent {
+  color: red;
+  font-weight: bold;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .att-main {
+    margin-left: 0;
+    padding: 70px 15px 15px;
+  }
+
+  .att-header,
+  .att-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

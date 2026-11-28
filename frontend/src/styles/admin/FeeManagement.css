@@ -1,0 +1,245 @@
+/* =========================
+   MAIN CONTAINER
+========================= */
+.fee-main {
+  margin-left: 240px;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #fff;
+  min-height: 100vh;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+.fee-main h1 {
+  color: #bf8191;
+  margin-bottom: 5px;
+  font-size: 28px;
+}
+
+.subtitle {
+  color: #7a5a63;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* =========================
+   TABS
+========================= */
+.fee-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: #f7e9ee;
+  color: #7a5a63;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.tab:hover {
+  background: #e8a9b8;
+  color: white;
+}
+
+.tab.active {
+  background: #bf8191;
+  color: white;
+  box-shadow: 0 6px 15px rgba(191, 129, 145, 0.25);
+}
+
+/* =========================
+   GENERATE BUTTON
+========================= */
+.generate-btn {
+  background: linear-gradient(135deg, #bf8191, #e8a9b8);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(191, 129, 145, 0.25);
+}
+
+.generate-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #e8a9b8, #bf8191);
+  box-shadow: 0 10px 22px rgba(191, 129, 145, 0.35);
+}
+
+.generate-btn:active {
+  transform: scale(0.98);
+}
+
+/* =========================
+   TABLE DESIGN
+========================= */
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.fee-table th,
+.fee-table td {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.fee-table thead {
+  background: #bf8191;
+  color: white;
+}
+
+.fee-table tbody td {
+  color: #333;
+}
+
+.fee-table tbody tr:nth-child(even) {
+  background: #fdf7f9;
+}
+
+.fee-table tbody tr:hover {
+  background: #f7e9ee;
+  transition: 0.2s;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.unpaid {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.rejected {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.pay-btn {
+  background: #bf8191;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.pay-btn:hover {
+  background: #a96b7a;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: #fee2e2;
+  color: #991b1b;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+
+/* =========================
+   VIEW CHALLAN BUTTON
+========================= */
+.view-challan-btn {
+  background: #f3dce3;
+  color: #7a5a63;
+  padding: 6px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.view-challan-btn:hover {
+  background: #e8a9b8;
+  color: white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .fee-main {
+    padding: 25px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .fee-main {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .fee-tabs {
+    flex-direction: column;
+  }
+
+  .tab {
+    width: 100%;
+  }
+
+  .generate-btn {
+    width: 100%;
+  }
+
+  .fee-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .fee-table th,
+  .fee-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+}

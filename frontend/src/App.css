@@ -1,0 +1,76 @@
+/* App.css — Global Styles */
+
+/* Reset (default margins remove karna) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body style (poore page ka background aur font) */
+body {
+  font-family: "Poppins", sans-serif; /* clean font */
+  background-color: #fff;              /* white background */
+  color: #333;                         /* dark text color */
+  line-height: 1.6;                    /* readable spacing */
+  overflow-x: hidden;                  /* side scroll band */
+}
+
+/* Links ka default underline hatana */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Headings thoda bold aur dark */
+h1, h2, h3, h4, h5, h6 {
+  color: #222;
+  font-weight: 600;
+  font-family: 'Poppins' , serif;
+}
+
+/* Paragraphs ka thoda margin */
+p {
+  margin-bottom: 1rem;
+}
+
+.app-content {
+  opacity: 0;
+  padding-top: 60px;
+}
+
+.splash-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20000;
+}
+
+.fade-in {
+  opacity: 1;
+  animation: fadeInPage 1.2s ease-in-out;
+}
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Toast notifications above fixed navbar */
+.Toastify__toast-container {
+  z-index: 10050 !important;
+}
+
+.Toastify__toast-container--top-right,
+.Toastify__toast-container--top-left,
+.Toastify__toast-container--top-center {
+  top: 70px !important;
+}

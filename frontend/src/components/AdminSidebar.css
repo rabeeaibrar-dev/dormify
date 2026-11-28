@@ -1,0 +1,329 @@
+/* ── main content offset (sibling of sidebar) ── */
+.main-content,
+.dashboard-main,
+.students-main,
+.registrations-main,
+.fee-main,
+.complaints-main,
+.reports-main,
+.notifications-main,
+.settings-main,
+.room-main,
+.geo-main,
+.att-logs-main,
+.daily-att-main {
+  margin-left: 70px;
+  transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.sidebar.open ~ .main-content,
+.sidebar.open ~ .dashboard-main,
+.sidebar.open ~ .students-main,
+.sidebar.open ~ .registrations-main,
+.sidebar.open ~ .fee-main,
+.sidebar.open ~ .complaints-main,
+.sidebar.open ~ .reports-main,
+.sidebar.open ~ .notifications-main,
+.sidebar.open ~ .settings-main,
+.sidebar.open ~ .room-main,
+.sidebar.open ~ .geo-main,
+.sidebar.open ~ .att-logs-main,
+.sidebar.open ~ .daily-att-main {
+  margin-left: 240px;
+}
+
+.main-content {
+  padding: 20px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+}
+
+/* ADMIN PANEL HEADING FIX */
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  color: #bf8191;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 70px;
+  height: calc(100vh - 60px);
+  background: linear-gradient(180deg, #bf8191, #e7a9bb);
+  color: white;
+  transition: width 0.3s ease;
+  position: fixed;
+  top: 60px;
+  left: 0;
+  z-index: 1000;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.top-section,
+.admin-user-info {
+  flex-shrink: 0;
+}
+
+.sidebar.open {
+  width: 240px;
+}
+
+/* Top section */
+.top-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  min-height: 52px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.sidebar:not(.open) .top-section {
+  justify-content: center;
+  padding: 12px 8px;
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.toggle-btn {
+  font-size: 18px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.admin-sidebar-backdrop {
+  position: fixed;
+  inset: 60px 0 0 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1999;
+}
+
+.admin-mobile-menu-btn {
+  position: fixed;
+  top: 72px;
+  left: 14px;
+  z-index: 1998;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: #bf8191;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+.admin-user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  margin: 8px 12px 6px;
+}
+
+.admin-user-icon {
+  color: white;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.admin-user-name {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Menu — block layout inside flex child so scrollbar tracks scroll position */
+.menu {
+  margin-top: 4px;
+  flex: 1 1 0%;
+  height: 0;
+  min-height: 0;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.55) rgba(255, 255, 255, 0.12);
+  padding: 4px 6px 10px 10px;
+}
+
+.menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menu::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  margin: 4px 0;
+}
+
+.menu::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 6px;
+  min-height: 40px;
+}
+
+.menu::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 2px;
+  color: #f3f4f6;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  border-radius: 10px;
+  box-sizing: border-box;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sidebar:not(.open) .menu-item {
+  justify-content: center;
+  padding: 10px;
+  gap: 0;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.menu-item.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.menu-item svg {
+  font-size: 18px;
+  flex-shrink: 0;
+  width: 20px;
+}
+
+/* Logout */
+.logout {
+  margin: 8px 12px 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #b37a8d;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.sidebar:not(.open) .logout {
+  justify-content: center;
+  gap: 0;
+  padding: 10px;
+  margin: 8px 8px 16px;
+}
+
+.logout:hover {
+  background: #dcc3cb;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 1024px) {
+  .sidebar.open ~ .main-content,
+  .sidebar.open ~ .dashboard-main,
+  .sidebar.open ~ .students-main,
+  .sidebar.open ~ .registrations-main,
+  .sidebar.open ~ .fee-main,
+  .sidebar.open ~ .complaints-main,
+  .sidebar.open ~ .reports-main,
+  .sidebar.open ~ .notifications-main,
+  .sidebar.open ~ .settings-main,
+  .sidebar.open ~ .room-main,
+  .sidebar.open ~ .geo-main,
+  .sidebar.open ~ .att-logs-main,
+  .sidebar.open ~ .daily-att-main {
+    margin-left: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar.mobile {
+    left: -280px;
+    width: min(280px, 88vw);
+    z-index: 2000;
+    transition: left 0.3s ease;
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+  }
+
+  .sidebar.mobile.open {
+    left: 0;
+    width: min(280px, 88vw);
+  }
+
+  .sidebar.mobile:not(.open) {
+    pointer-events: none;
+  }
+
+  .main-content,
+  .dashboard-main,
+  .students-main,
+  .registrations-main,
+  .fee-main,
+  .complaints-main,
+  .reports-main,
+  .notifications-main,
+  .settings-main,
+  .room-main,
+  .geo-main,
+  .att-logs-main,
+  .daily-att-main {
+    margin-left: 0 !important;
+    padding-top: 70px !important;
+    width: 100% !important;
+    max-width: 100vw;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content h1,
+  .main-content h2,
+  .main-content h3 {
+    font-size: 18px;
+  }
+}

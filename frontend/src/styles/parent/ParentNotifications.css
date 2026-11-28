@@ -1,0 +1,138 @@
+.notifications-page {
+  display: flex;
+  min-height: 100vh;
+  background: #fff5f8;
+}
+
+/* MAIN AREA CENTER */
+.parent-main {
+  flex: 1;
+  margin-left: 240px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 30px;
+}
+
+/* TITLE */
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #d63384;
+  margin-bottom: 5px;
+
+  animation: fadeDown 0.5s ease;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Mark All as Read Button */
+.mark-read-btn {
+  background: #d63384;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(214, 51, 132, 0.25);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.mark-read-btn:hover {
+  background: #c11e7d;
+  box-shadow: 0 6px 18px rgba(214, 51, 132, 0.35);
+  transform: translateY(-2px);
+}
+
+.mark-read-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(214, 51, 132, 0.25);
+}
+
+/* LIST CENTER */
+.notifications-list {
+  width: 100%;
+  max-width: 750px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* CARD */
+.notification-card {
+  background: white;
+  padding: 16px 18px;
+  border-radius: 14px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+  transition: 0.2s ease;
+}
+
+.notification-card:hover {
+  transform: translateY(-3px);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TEXT */
+.notification-card p {
+  margin: 8px 0;
+  color: #444;
+}
+
+.notification-card small {
+  color: #888;
+}
+
+/* ANIMATION */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .parent-main {
+    margin-left: 80px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .parent-main {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .notifications-list {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+}

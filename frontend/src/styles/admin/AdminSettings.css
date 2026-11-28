@@ -1,0 +1,186 @@
+.settings-page {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.settings-main {
+  flex: 1;
+  margin-left: 230px;
+  padding: 30px;
+  max-width: 900px;
+}
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.settings-header-icon {
+  font-size: 32px;
+  color: #9b4d72;
+}
+
+.settings-header h2 {
+  color: #333;
+  margin: 0 0 4px;
+}
+
+.settings-header p {
+  color: #666;
+  margin: 0;
+  font-size: 14px;
+}
+
+.settings-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.section-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9b4d72;
+  margin-bottom: 6px;
+}
+
+.section-title-row h3 {
+  margin: 0;
+  color: #9b4d72;
+}
+
+.section-desc {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 20px;
+  line-height: 1.5;
+}
+
+.settings-form-card,
+.settings-list-card {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.settings-form-card h4,
+.settings-list-card h4 {
+  margin: 0 0 16px;
+  color: #444;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field.full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-field input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #9b4d72;
+  box-shadow: 0 0 0 3px rgba(155, 77, 114, 0.12);
+}
+
+.settings-btn-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.settings-btn {
+  padding: 10px 18px;
+  background: #9b4d72;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.settings-btn:hover {
+  background: #874263;
+}
+
+.settings-btn.secondary {
+  background: #888;
+}
+
+.settings-btn.secondary:hover {
+  background: #666;
+}
+
+.settings-btn.small {
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.location-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.location-item:last-child {
+  border-bottom: none;
+}
+
+.location-item strong {
+  color: #333;
+}
+
+.location-item p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.empty-msg {
+  color: #888;
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .settings-main {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

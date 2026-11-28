@@ -1,0 +1,111 @@
+/* FAQ.css */
+
+.faq-main {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.faq-title {
+  text-align: center;
+  font-size: 28px;
+  color: #d63384; /* pastel pink for your theme */
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.faq-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.faq-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.faq-question {
+  padding: 18px 25px;
+  font-weight: 500;
+  font-size: 17px;
+  color: #333;
+  position: relative;
+}
+
+.faq-question::after {
+  content: "+";
+  position: absolute;
+  right: 25px;
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.faq-card.open .faq-question::after {
+  content: "−";
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  padding: 0 25px;
+  background: #fdf0f8; /* subtle pastel background */
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+}
+
+.faq-card.open .faq-answer {
+  padding: 15px 25px;
+  max-height: 500px; /* enough height for any content */
+}
+
+
+/* ===================== */
+/* 🔥 RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .faq-main {
+    margin: 30px auto;
+  }
+
+  .faq-title {
+    font-size: 24px;
+  }
+
+  .faq-question {
+    font-size: 15px;
+    padding: 14px 18px;
+    padding-right: 40px;
+  }
+
+  .faq-answer {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-main {
+    margin: 20px auto;
+  }
+
+  .faq-title {
+    font-size: 20px;
+  }
+
+  .faq-question {
+    font-size: 14px;
+  }
+
+  .faq-answer {
+    font-size: 13px;
+  }
+}

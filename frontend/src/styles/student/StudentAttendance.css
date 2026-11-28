@@ -1,0 +1,405 @@
+/* MAIN LAYOUT */
+.attendance-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #fff7fa;
+}
+
+/* MAIN CONTENT — offset handled by StudentSidebar sibling selector */
+.attendance-main {
+  flex: 1;
+  padding: 30px;
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.attendance-header h2 {
+  color: #b56b7b;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 26px;
+}
+
+.attendance-header p {
+  color: #777;
+  margin-top: 0;
+  font-size: 14px;
+}
+
+/* CARD */
+.attendance-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  margin-top: 20px;
+  transition: 0.3s ease;
+}
+
+.attendance-card h3 {
+  color: #b56b7b;
+  margin-bottom: 10px;
+}
+
+.section-desc {
+  color: #666;
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+
+.daily-attendance-card {
+  border: 1px solid #f0d9e2;
+}
+
+.daily-marked {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.daily-mark-btn {
+  background: #27ae60;
+}
+
+.daily-history {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f0e6e9;
+}
+
+.daily-history h4 {
+  color: #b56b7b;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.daily-history-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f5eef1;
+  font-size: 13px;
+  color: #555;
+}
+
+.daily-present {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.daily-late {
+  color: #e67e22;
+  font-weight: 600;
+}
+
+.daily-pending {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.daily-absent {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.attendance-section-divider {
+  display: flex;
+  align-items: center;
+  margin: 24px 0 8px;
+  color: #b56b7b;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.attendance-section-divider::before,
+.attendance-section-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ecd5de;
+}
+
+.attendance-section-divider span {
+  padding: 0 12px;
+}
+
+/* STATUS TEXT */
+.status-text {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* COMMON BUTTON STYLE (same for both) */
+.attendance-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  background: #cba4b1;
+  color: white;
+  transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.attendance-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* ACTIVE (clicked state) */
+.attendance-btn.active {
+  background: #b56b7b;
+}
+
+/* NOTIFICATIONS */
+.attendance-notifications {
+  margin-top: 25px;
+}
+
+.attendance-notifications h3 {
+  color: #b56b7b;
+  margin-bottom: 10px;
+}
+
+.notif-card {
+  background: white;
+  padding: 15px;
+  border-left: 4px solid #cba4b1;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.notif-header h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.notif-header span {
+  font-size: 12px;
+  color: #888;
+}
+
+.empty {
+  color: #888;
+  font-size: 14px;
+}
+
+.hostel-info-card {
+  margin-top: 20px;
+}
+
+.geo-detail {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0;
+}
+
+.gps-status {
+  color: #9b4d72;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.distance-info {
+  margin-bottom: 14px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.distance-text {
+  font-size: 13px;
+  color: #555;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.distance-text.inside {
+  color: #27ae60;
+}
+
+.distance-text.outside {
+  color: #c0392b;
+  font-weight: 500;
+}
+
+.refresh-distance-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #cba4b1;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.refresh-distance-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cycle-steps {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.cycle-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #f5f5f5;
+  font-size: 13px;
+  color: #888;
+}
+
+.cycle-step .step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ddd;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.cycle-step.current {
+  background: #fce9ec;
+  color: #9b4d72;
+  font-weight: 500;
+}
+
+.cycle-step.current .step-num {
+  background: #b56b7b;
+  color: white;
+}
+
+.cycle-step.done {
+  background: #e8f7ef;
+  color: #27ae60;
+}
+
+.cycle-step.done .step-num {
+  background: #27ae60;
+  color: white;
+}
+
+.flow-hint {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.status-badge {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  background: #eee;
+}
+
+.status-badge.checked_in {
+  background: #e8f7ef;
+  color: #27ae60;
+}
+
+.status-badge.checked_out,
+.status-badge.outside {
+  background: #fdecea;
+  color: #c0392b;
+}
+
+.status-badge.inside {
+  background: #e8f7ef;
+  color: #27ae60;
+}
+
+.attendance-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+  .attendance-main {
+    margin-left: 70px;
+    width: calc(100% - 70px);
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .attendance-main {
+    margin-left: 0;
+    width: 100%;
+    padding: 20px 15px;
+  }
+
+  .attendance-header h2 {
+    font-size: 22px;
+  }
+
+  .attendance-card {
+    padding: 15px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .btn-group button {
+    width: 100%;
+  }
+
+  .notif-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .attendance-main {
+    padding: 15px;
+  }
+
+  .attendance-header h2 {
+    font-size: 20px;
+  }
+
+  .status-text {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,167 @@
+/* ===================== PAGE WRAPPER ===================== */
+.mess-container {
+  margin-left: 240px;
+  padding: 32px;
+  background: linear-gradient(135deg, #fff7fa, #ffffff);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  color: #1f2937;
+}
+
+/* ===================== TITLE ===================== */
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #b56b7b;
+  letter-spacing: 0.5px;
+}
+
+/* ===================== CARD ===================== */
+.card {
+  background: #ffffff;
+  padding: 24px;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(182, 102, 124, 0.08);
+  border: 1px solid rgba(225, 229, 235, 0.95);
+}
+
+.rules-card {
+  border-left: 5px solid #f7c3d6;
+}
+
+/* ===================== TEXT ===================== */
+h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+ul {
+  padding-left: 0;
+  margin-top: 10px;
+  list-style: none;
+}
+
+li {
+  position: relative;
+  margin-bottom: 12px;
+  padding-left: 24px;
+  color: #475569;
+  line-height: 1.7;
+}
+
+li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #b56b7b;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.timing-row {
+  margin-bottom: 14px;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* ===================== TABLE ===================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 500px;
+}
+
+table th {
+  background: #f8fafc;
+  padding: 14px;
+  text-align: left;
+  font-weight: 600;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+table td {
+  padding: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+}
+
+table tr:hover {
+  background: #f9fafb;
+}
+
+table tr:nth-child(even) {
+  background: #fcfcff;
+}
+
+/* ===================== WRAPPER FOR TABLE ===================== */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .mess-container {
+    margin-left: 200px;
+    padding: 24px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .mess-container {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  table th,
+  table td {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .mess-container {
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+}

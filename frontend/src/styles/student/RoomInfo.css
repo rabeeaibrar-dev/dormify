@@ -1,0 +1,90 @@
+.myroom-page {
+  padding: 30px;
+  background: #fff7fa;
+  min-height: 100vh;
+
+  /* ✅ CENTER FIX */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TITLE ANIMATION */
+.animate-title {
+  font-size: 28px;
+  color: #b56b7b;
+  margin-bottom: 20px;
+  animation: fadeDown 0.6s ease-in-out;
+
+  /* optional: center title */
+  text-align: center;
+}
+
+/* CARD ANIMATION */
+.animate-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 500px;
+  width: 100%; /* important for responsive center */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  animation: fadeUp 0.6s ease-in-out;
+  transition: 0.3s;
+}
+
+.animate-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ROW STYLE */
+.room-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.room-row span {
+  color: #777;
+}
+
+/* STATUS COLORS */
+.occupied {
+  color: #e74c3c;
+}
+
+.available {
+  color: #2ecc71;
+}
+
+.pending {
+  color: #f39c12;
+}
+
+.paid {
+  color: #2ecc71;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

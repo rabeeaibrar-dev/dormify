@@ -1,0 +1,98 @@
+/* =======================
+   🌸 About Page Styles
+   ======================= */
+
+/* Main about section (top part) */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 10%;
+  background-color: #ffff;
+}
+
+.about-left img {
+  width: 280px;
+}
+
+.about-right {
+  max-width: 500px;
+}
+
+.about-right h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #111;
+  text-align: center;
+}
+
+.about-right p {
+  color: #444;
+  line-height: 1.6;
+  font-size: 15px;
+  text-align: left center;
+}
+
+/* Details Section (bottom part with gradient background) */
+.about-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+ background-color: #fff;
+  
+}
+
+.details-left {
+  width: 55%;
+}
+
+.details-left p {
+  color: #222;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.details-left .quote {
+  font-style: italic;
+  font-weight: 500;
+  margin-top: 15px;
+}
+
+.details-right img {
+  width: 330px;
+  border-radius: 8px;
+  border: 4px solid #d98f9e;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  background-color: #d4a8b6;
+  color: white;
+  padding: 5px;
+  font-size: 14px;
+  
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-section,
+  .about-details {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .details-left, .details-right {
+    width: 100%;
+  }
+
+  .about-left img, .details-right img {
+    width: 250px;
+  }
+}

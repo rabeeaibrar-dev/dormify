@@ -1,0 +1,214 @@
+.gallery-container {
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+.gallery-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.gallery-desc {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Category Buttons */
+.gallery-categories {
+  margin-bottom: 30px;
+}
+
+.category-btn {
+  border: 1px solid #bf8191;
+  background-color: #fff;
+  color: #b67f91;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.category-btn:hover,
+.category-btn.active {
+  background-color: #c599a8;
+  color: #fff;
+}
+
+/* Image Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Hostel Map styles */
+.hostel-map-card {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff5f7;
+  border-radius: 24px;
+  box-shadow: 0 16px 40px rgba(211, 153, 165, 0.18);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.hostel-map-header {
+  text-align: left;
+}
+
+.hostel-map-header h3 {
+  margin: 0;
+  color: #9b3756;
+  font-size: 1.8rem;
+  letter-spacing: 0.02em;
+}
+
+.hostel-map-header p {
+  margin: 8px 0 0;
+  color: #7d4f5e;
+  line-height: 1.6;
+}
+
+.hostel-map-frame {
+  width: 100%;
+  min-height: 360px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(233, 185, 197, 0.45);
+  background: #fdf1f6;
+}
+
+.hostel-map-frame iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+}
+
+.hostel-map-details {
+  text-align: left;
+  color: #6e4a58;
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
+
+.hostel-map-details p {
+  margin: 0 0 8px;
+}
+
+.directions-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 14px 22px;
+  background: #f6d4dd;
+  color: #6d2f4d;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.directions-button:hover {
+  background: #e8b9c8;
+  transform: translateY(-1px);
+}
+
+/* ===================== */
+/* 🔥 RESPONSIVE FIX */
+/* ===================== */
+
+@media (max-width: 900px) {
+  .hostel-map-card {
+    padding: 22px;
+  }
+
+  .hostel-map-frame {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 500px) {
+  .gallery-container {
+    padding: 28px 16px;
+  }
+
+  .gallery-title {
+    font-size: 1.6rem;
+  }
+
+  .category-btn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .hostel-map-frame {
+    min-height: 260px;
+  }
+
+  .directions-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .map-row {
+    grid-template-columns: 1fr;
+  }
+
+  .lobby,
+  .mess {
+    grid-column: span 1;
+  }
+
+  .gallery-title {
+    font-size: 1.5rem;
+  }
+
+  .category-btn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+   .gallery-item img {
+    height: 160px;
+  }
+}
