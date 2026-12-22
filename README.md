@@ -9,6 +9,7 @@ A web-based hostel management system, built as a BSCS Final Year Project by a te
 - Attendance tracking
 - Fee challan upload with admin verification
 - Complaint management with real-time notifications
+- Mess Management control
 - View-only parent portal
 - Monthly reports with charts
 
